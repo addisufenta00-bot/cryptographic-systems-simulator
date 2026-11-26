@@ -26,6 +26,20 @@ The application features a **Dynamic Multi-Criteria Comparison Engine** that exe
 
 ---
 
+## 📸 Application User Interface (UI Design Showcase)
+
+### 1. Interactive Cipher Simulator & Step-by-Step Visualizer
+![Interactive Cipher Simulator](docs/screenshots/cipher_simulator.png)
+
+*Figure 1: Dedicated left navigation rail, vertical cipher selectors, dual-mode operation banner, and character-by-character modular math breakdown.*
+
+### 2. Dynamic Multi-Criteria Algorithm Comparison Dashboard
+![Dynamic Algorithm Comparison Dashboard](docs/screenshots/algorithm_comparison.png)
+
+*Figure 2: Real-time execution latency benchmark, Shannon Entropy meter, Index of Coincidence analysis, and live Canvas comparison bar charts.*
+
+---
+
 ## 🚀 Key Architectural Features
 
 ### 1. 🔐 Interactive Cipher Simulator
