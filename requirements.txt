@@ -1,0 +1,6 @@
+# Core Cryptographic Simulator Dependencies
+# This project uses the Python Standard Library (Tkinter, time, math, collections).
+# Zero external packages are strictly required for crypto_simulator.py to run.
+
+# Optional Modern Cryptography dependencies (used in crypto_lab.py for AES-256 and RSA-2048):
+pycryptodome>=3.20.0
